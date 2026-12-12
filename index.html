@@ -185,6 +185,10 @@
     .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
   }
 
+  .release-grid { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap:56px; align-items:center; }
+  .release-grid img { width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border:1px solid var(--line); }
+  .release-date { font-family: var(--font-heading); font-weight:900; font-size: clamp(28px,4vw,44px); color: var(--yellow); margin: 18px 0 0; }
+  @media (max-width: 900px) { .release-grid { grid-template-columns: 1fr; gap:32px; } }
   @media (max-width: 900px) {
     .navlinks { display: none; }
     nav.top { justify-content: center; }
@@ -325,6 +329,7 @@
     <span style="font-family:var(--font-heading); font-weight:900; font-size:19px; letter-spacing:-.02em; color:var(--yellow)">CRESCENDO ROSE ENTERTAINMENT</span>
   </div>
   <div class="navlinks">
+    <a href="#release">New release</a>
     <a href="#roster">Roster</a>
     <a href="#services">Services</a>
     <a href="#studio">Studio</a>
@@ -359,6 +364,24 @@
     <div class="stat"><b>2026</b><span>Open for submissions</span></div>
   </div>
 </div>
+
+<section id="release" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="reveal">New release</h2>
+      <span class="meta mono">SINGLE · 2027</span>
+    </div>
+    <div class="release-grid">
+      <img src="images/the-night-shift.jpg" width="900" height="900" loading="lazy" alt="Cover art for The Night Shift: an illustrated night guard in a black leather jacket and cap, walking forward with a flashlight in hand">
+      <div class="reveal">
+        <div class="mono" style="font-size:12px; letter-spacing:.14em; color:var(--text-dim)">RICK MAGNUS ROSE</div>
+        <h3 style="font-size:clamp(34px,5vw,56px); margin:10px 0 0; line-height:1.02">The Night Shift</h3>
+        <p class="release-date">Friday, January 22, 2027</p>
+        <p class="lead">An anthem for everyone who works while the world sleeps. Luxury soul over hard-hitting trap, written from Rick's time on the night shift as a security guard. Out on all streaming platforms.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="statement">
   <div class="container">
@@ -510,9 +533,9 @@
       </div>
       <div class="reveal">
         <div class="thumb"></div>
-        <span class="meta">2026 · ARTIST</span>
-        <h4>Rick Magnus Rose — first release in motion</h4>
-        <p>Alt jazz and progressive R&amp;B. First single in production now.</p>
+        <span class="meta">DEC 2026 · RELEASE</span>
+        <h4>"The Night Shift" — out January 22, 2027</h4>
+        <p>Rick Magnus Rose's first single, an anthem for the night shift. On all streaming platforms Friday, January 22.</p>
       </div>
     </div>
   </div>
